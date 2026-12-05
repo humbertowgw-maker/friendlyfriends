@@ -27,7 +27,7 @@
     "y-websocket": "^3.1.0"
   },
   "devDependencies": {
-    "concurrently": "^10.0.7",
+    "concurrently": "^10.1.0",
     "vitest": "^4.1.11"
   }
 }
